@@ -56,13 +56,20 @@ void print_avg_exec_times(double *asm_times, double *c_times, int vector_size, i
     printf("C: %.*f s\n", DBL_DIG, total_c_time / n);
 }
 
-void print_vector(double *vector, int n)
+void print_outputs(double *asm_output, double *c_output, int n)
 {
     n = n <= 10 ? n : 10; // limit to printing 10 elements only
 
-    printf("Vector -> ");
+    printf("ASM output vector -> \t");
     for (int i = 0; i < n; i++) {
-        printf("%lf, ", vector[i]);
+        printf("%lf, ", asm_output[i]);
+    }
+
+    printf("\n");
+
+    printf("C output vector -> \t");
+    for (int i = 0; i < n; i++) {
+        printf("%lf, ", c_output[i]);
     }
 
     printf("\n");

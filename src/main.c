@@ -53,6 +53,8 @@ int main(int argc, char *argv[])
         }
 
         print_avg_exec_times(asm_times, c_times, sizes[i], n_trials);
+        printf("\n");
+        print_outputs(asm_output, c_output, n);
         correctness_check(asm_output, c_output, n);
 
         free(asm_times);
