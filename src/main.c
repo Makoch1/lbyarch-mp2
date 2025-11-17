@@ -29,7 +29,7 @@ int main(int argc, char *argv[])
         double *asm_output = initialize_vector(n, 0.0);
         double *c_output = initialize_vector(n, 0.0);
 
-        int n_trials = argc == 1 ? 1 : atoi(argv[0]);
+        int n_trials = argc == 1 ? 1 : atoi(argv[1]);
 
         // stores the time results of trials
         double *asm_times = initialize_vector(n_trials, 0.0);

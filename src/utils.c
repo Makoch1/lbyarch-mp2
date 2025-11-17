@@ -51,7 +51,7 @@ void print_avg_exec_times(double *asm_times, double *c_times, int vector_size, i
         total_c_time += c_times[j];
     }
 
-    printf("\nFor size [%d], average execution times are:\n", vector_size_exp);
+    printf("\nFor size [2^%d], average execution times are:\n", vector_size_exp);
     printf("ASM: %.*f s\n", DBL_DIG, total_asm_time / n);
     printf("C: %.*f s\n", DBL_DIG, total_c_time / n);
 }
